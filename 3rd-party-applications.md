@@ -26,7 +26,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
 * [Qtractor](http://qtractor.sourceforge.net/qtractor-index.html) - An audio/MIDI multi-track sequencer application
 * [Kid3](http://kid3.sourceforge.net/) - Audio files tagger
-* See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
 
 ### Image Viewers
 * [Nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
