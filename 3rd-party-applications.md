@@ -14,6 +14,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Music Players
 * [Cantata](https://code.google.com/p/cantata/) — Extremely featureful MPD client, with Qt4 and Qt5 interfaces.
 * [Clementine](http://www.clementine-player.org/) — modern music player and library organiser inspired by Amarok 1.4.
+* [Groove](https://github.com/zhiyiYo/Groove) — A cross-platform music player based on PyQt5.
 * [YaRock](http://qt-apps.org/content/show.php?content=129372) — Modern Music Player with collection browser based on cover art.
 * [Tomahawk](http://www.tomahawk-player.org/) — The social media player.
 * [Musique](http://flavio.tordini.org/musique) — Music player with a clean and innovative interface.
